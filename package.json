@@ -44,7 +44,7 @@
 	"author": "",
 	"license": "MIT NON-AI License",
 	"devDependencies": {
-		"@apollo/server": "^5.5.1",
+		"@apollo/server": "^6.0.0",
 		"@as-integrations/aws-lambda": "^4.1.0",
 		"@graphql-tools/schema": "^10.0.38",
 		"@types/bun": "latest",
